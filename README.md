@@ -1,4 +1,4 @@
-# Network Lab — Two-Branch Enterprise Network (Cisco Packet Tracer)
+# Network Lab: Two-Branch Enterprise Network (Cisco Packet Tracer)
 
 Capstone lab from the IT Gate Academy infrastructure track. A multi-branch network for two sites, Cairo and Alexandria, built and tested in Cisco Packet Tracer: four VLANs at each branch, redundant gateways, routing between branches, internet access through NAT, and Layer 2 hardening on the access layer.
 
